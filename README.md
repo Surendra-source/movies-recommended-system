@@ -6,8 +6,4 @@ Performed data preprocessing, feature extraction, and similarity analysis on mov
 
 Demonstrated practical understanding of recommendation algorithms and ML workflows.
 
-Coffee Machine Simulator | Python
 
-Developed a Python-based coffee vending simulation handling user input and resource management.
-
-Applied core programming concepts including functions, loops, and conditional logic.
